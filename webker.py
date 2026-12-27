@@ -1,4 +1,4 @@
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 import requests
 import argparse
@@ -112,6 +112,13 @@ class WebKer:
                                 "Potential RCE detected in the URL. "
                                 "Please ensure you have permission to execute commands on the target."
                             )
+
+                    else:
+                        print(
+                            f"[{self.light_blue}{self.time_str}{self.white}]"
+                            f"[{self.green}INFO{self.white}] "
+                            "No immediate RCE detected. Proceeding with caution."
+                        )
 
                 if args.url and args.parameter and args.method.upper() == "GET":
 
@@ -340,13 +347,11 @@ def parse_arguments():
 
     parser.add_argument(
         "-a", "--analyze",
-        metavar="IMAGE",
         help="Analyze metadata of the specified image"
     )
 
     parser.add_argument(
         "-s", "--steganografi",
-        metavar="IMAGE",
         help="Image file whose metadata will be modified"
     )
 
