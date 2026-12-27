@@ -68,7 +68,8 @@ python3 webker.py -a <IMAGE>
 python3 webker.py -s <IMAGE> --payload <YOUR PAYLOAD>
 ```
 
-<p>These commands <i>(Analyze / Steganografi And Insert Payload)</i> when embedding a web shell payload into an image and attempting to execute it through an LFI vulnerability. This technique can be used as an additional attack vector when the target is vulnerable to LFI. WebKer provides support for this functionality.</p>
+<p>These commands <i>(Analyze / Steganografi And Insert Payload)</i> when embedding a web shell payload into an image and attempting to execute it through an LFI vulnerability. This technique can be used as an additional attack vector when the target is vulnerable to LFI. WebKer provides support for this functionality.
+Note, if you using these commands, then your system should be have exiftool. You can download here <a href="https://exiftool.org/" target="_blank">link</a>.</p>
 
 - Update
 
