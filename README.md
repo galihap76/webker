@@ -12,9 +12,7 @@ WebKer is short for **Web Kerang**, an Indonesian wordplay that translates to We
 
 The idea behind this project came from my interest in web security, particularly Remote Code Execution (RCE) vulnerabilities. When I encounter a potential RCE vulnerability during an authorized security assessment, I want to have a tool that can help me validate and investigate it.
 
-This project is also a way for me to learn, experiment, and share what I build with the developer and cybersecurity community.
-
-WebKer is still a work in progress, and contributions, suggestions, and feedback are welcome.
+This project is also a way for me to learn, experiment, and share what I build with the developer and cybersecurity community. WebKer is still a work in progress, and contributions, suggestions, and feedback are welcome.
 
 **Disclaimer:** WebKer is intended for authorized security testing only. Do not use it against systems without permission.
 
@@ -33,7 +31,7 @@ WebKer is still a work in progress, and contributions, suggestions, and feedback
 
 3. pip install -r requirements.txt
 
-4. python webker.py -h
+4. python3 webker.py -h
 ```
 
 ## Usage
