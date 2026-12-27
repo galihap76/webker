@@ -1,4 +1,4 @@
-<img width="2546" height="1274" alt="carbon 4" src="https://github.com/user-attachments/assets/695b562f-509d-48bc-bf09-03e8a99e7766" />
+<img width="2560" height="1274" alt="carbon (5)" src="https://github.com/user-attachments/assets/d76b65d6-d768-4173-9325-8117d9d88165" />
 
 <hr/>
 
