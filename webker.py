@@ -337,7 +337,7 @@ def parse_arguments():
 
     parser.add_argument(
         "-m", "--method",
-        help="The HTTP method to use (GET, POST, etc.)"
+        help="The HTTP method to use (GET, POST)"
     )
 
     parser.add_argument(
