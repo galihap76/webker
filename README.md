@@ -1,8 +1,8 @@
-<img width="2416" height="1236" alt="carbon (2)" src="https://github.com/user-attachments/assets/6b41384a-f050-439d-a7b2-5299499ec67a" />
+<img width="2506" height="1198" alt="carbon (3)" src="https://github.com/user-attachments/assets/4761948a-52ec-4f3f-80ce-2e2156e59a6b" />
 
 <hr/>
 
-![version-1.0.0](https://img.shields.io/badge/version-1.0.0-green)
+![version-1.1.0](https://img.shields.io/badge/version-1.1.0-green)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://img.shields.io/badge/license-MIT-blue)
 [![Python3](https://img.shields.io/badge/language-Python3-red)](https://img.shields.io/badge/language-Python3-red)
 
@@ -20,7 +20,7 @@ WebKer is still a work in progress, and contributions, suggestions, and feedback
 
 ## Features
 
-- Do RCE via CLI (Python)
+- Do RCE via web & cli (PHP & Python)
 - Insert web shell payload via image (steganografi)
 - Analyze metadata image
 
@@ -38,29 +38,46 @@ WebKer is still a work in progress, and contributions, suggestions, and feedback
 
 ## Usage
 
-Do RCE via CLI
+- Detect RCE
 
 ```
-python3 webker.py -u <URL> -p <parameter> -m <METHOD> --cookie=<COOKIE> (cookie is opsional)
+python3 webker.py -u "http://example.com/webker.php"
 ```
 
-Analyze Image 
+- Do RCE via CLI
+
+```
+# GET method 
+
+python3 webker.py -u "http://example.com/webker.php?cmd=" -p cmd -m "GET" --cookie="<YOUR COOKIE>" (cookie is opsional)
+
+# POST method
+
+python3 webker.py -u "http://example.com/webker.php" -m "POST" --cookie="<YOUR COOKIE>" (cookie is opsional)
+```
+
+- Analyze Image 
 
 ```
 python3 webker.py -a <IMAGE>
 ```
 
-Steganografi And Insert Payload
+- Steganografi And Insert Payload
 
 ```
 python3 webker.py -s <IMAGE> --payload <YOUR PAYLOAD>
 ```
 
-## Upcoming Features
+<p>These commands <i>(Analyze / Steganografi And Insert Payload)</i> when embedding a web shell payload into an image and attempting to execute it through an LFI vulnerability. This technique can be used as an additional attack vector when the target is vulnerable to LFI. WebKer provides support for this functionality.</p>
 
-- POST method support
-- Improving Web Shell
+- Update
+
+```
+python3 webker.py --update
+```
 
 <hr/>
 
-Updates will come whenever I have time to work on this project.
+## Support & Contributions
+
+WebKer is an ongoing project that will continue to receive updates, improvements, and new features whenever possible. Feedback, suggestions, and bug reports are always welcome to help improve the project. If you find WebKer useful, consider giving the repository a star. Your support is appreciated!
