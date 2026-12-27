@@ -49,11 +49,11 @@ python3 webker.py -u "http://example.com/webker.php"
 ```
 # GET method 
 
-python3 webker.py -u "http://example.com/webker.php?cmd=" -p cmd -m "GET" --cookie="<YOUR COOKIE>" (cookie is opsional)
+python3 webker.py -u "http://example.com/webker.php?cmd=" -p cmd -m "GET" --cookie="<YOUR COOKIE>" (cookie is optional)
 
 # POST method
 
-python3 webker.py -u "http://example.com/webker.php" -m "POST" --cookie="<YOUR COOKIE>" (cookie is opsional)
+python3 webker.py -u "http://example.com/webker.php" -m "POST" --cookie="<YOUR COOKIE>" (cookie is optional)
 ```
 
 - Analyze Image 
