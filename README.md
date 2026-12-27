@@ -8,15 +8,15 @@
 
 ## Why I Built WebKer
 
-WebKer is short for **Web Kerang**, an Indonesian wordplay that translates to Web Shell in English. WebKer was created as an open-source project to provide a simple tool for web security testing and experimentation.
+WebKer is short for **Web Kerang**, an Indonesian wordplay that translates to Web Shell in English. WebKer was created as an open-source project to provide a tool for web security testing and exploitation.
 
-The idea behind this project came from my interest in web security, particularly Remote Code Execution (RCE) vulnerabilities. When I encounter a potential RCE vulnerability during an authorized security assessment, I want to have a lightweight tool that can help me validate and investigate it.
+The idea behind this project came from my interest in web security, particularly Remote Code Execution (RCE) vulnerabilities. When I encounter a potential RCE vulnerability during an authorized security assessment, I want to have a tool that can help me validate and investigate it.
 
 This project is also a way for me to learn, experiment, and share what I build with the developer and cybersecurity community.
 
 WebKer is still a work in progress, and contributions, suggestions, and feedback are welcome.
 
-**Disclaimer:** WebKer is intended for educational purposes and authorized security testing only. Do not use it against systems without permission.
+**Disclaimer:** WebKer is intended for authorized security testing only. Do not use it against systems without permission.
 
 ## Features
 
