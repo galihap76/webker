@@ -2,7 +2,7 @@
 
 <hr/>
 
-![version-1.1.1](https://img.shields.io/badge/version-1.1.1-green)
+![version-1.1.2](https://img.shields.io/badge/version-1.1.2-green)
 [![MIT](https://img.shields.io/badge/license-MIT-blue)](https://img.shields.io/badge/license-MIT-blue)
 [![Python3](https://img.shields.io/badge/language-Python3-red)](https://img.shields.io/badge/language-Python3-red)
 
