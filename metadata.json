@@ -1,7 +1,7 @@
 {
   "name": "WebKer",
   "author": "Galih Anggoro Prasetya",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "WebKer is short for Web Kerang, an Indonesian wordplay that translates to Web Shell in English. Allow you can use WebKer to execute commands on a remote server through a web interface.",
   "license": "MIT"
 }
