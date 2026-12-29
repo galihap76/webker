@@ -1,4 +1,4 @@
-VERSION = "1.1.1"
+VERSION = "1.1.2"
 
 import requests
 import argparse
@@ -6,7 +6,6 @@ import re
 import exiftool
 import os
 import sys
-import time
 import datetime
 from json import loads
 from packaging import version
@@ -207,7 +206,7 @@ class WebKer:
         except Exception as e:
             return f"Error: {e}"
         
-    def steganografi(self):
+    def steganography(self):
         if not os.path.isfile(self.image_path):
             print(
                 f"[{self.light_blue}{self.time_str}{self.white}]"
@@ -239,6 +238,14 @@ class WebKer:
             )
 
     def analyze_metadata(self):
+
+        if not os.path.isfile(self.image_path):
+            print(
+                f"[{self.light_blue}{self.time_str}{self.white}]"
+                f"[{self.red}ERROR{self.white}] "
+                f"Image file not found: {self.image_path}"
+            )
+            return
 
         try:
             with exiftool.ExifToolHelper() as et:
@@ -327,7 +334,7 @@ def parse_arguments():
 
     parser.add_argument(
         "-u", "--url",
-        help="The URL of the web shell to use"
+        help="The URL of the web shell (e.g., http://example.com/webker.php)"
     )
 
     parser.add_argument(
@@ -347,12 +354,12 @@ def parse_arguments():
 
     parser.add_argument(
         "-a", "--analyze",
-        help="Analyze metadata of the specified image"
+        help="Analyze the metadata of an image file"
     )
 
     parser.add_argument(
-        "-s", "--steganografi",
-        help="Image file whose metadata will be modified"
+        "-s", "--steganography",
+        help="Define the image file to embed the payload in the metadata"
     )
 
     parser.add_argument(
@@ -364,7 +371,7 @@ def parse_arguments():
     parser.add_argument(
         "--payload", "--payload",
         type=str,
-        help="Insert payload to be embedded in the image metadata (requires --steganografi)"
+        help="Payload to embed in the image metadata (required with --steganography)"
     )
 
     args = parser.parse_args()
@@ -390,12 +397,12 @@ if __name__ == "__main__":
         webker.main()
 
     # Steganography
-    elif args.steganografi and args.payload:
+    elif args.steganography and args.payload:
         if args.payload is None:
-            print("--payload is required when using --steganografi")
+            print("--payload is required when using --steganography")
         else:
-            webker = WebKer(image_path=args.steganografi, payload=args.payload)
-            webker.steganografi()
+            webker = WebKer(image_path=args.steganography, payload=args.payload)
+            webker.steganography()
 
     # Analyze metadata
     elif args.analyze:
@@ -409,4 +416,4 @@ if __name__ == "__main__":
 
     # Invalid usage
     else:
-        print("Please provide the required arguments: --url, --parameter, and --method for command execution, or --steganografi with --payload for metadata modification, or --analyze for metadata analysis.")
+        print("Please provide the required arguments: --url, --parameter, and --method for command execution, or --steganography with --payload for metadata modification, or --analyze for metadata analysis.")
